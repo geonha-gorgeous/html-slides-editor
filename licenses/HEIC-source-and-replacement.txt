@@ -1,0 +1,40 @@
+HEIC/HEIF decoder
+
+The editor uses heic-to 1.6.7 (GNU LGPL v3), libheif 1.23.7 and
+libde265 1.0.16. Their license texts are in this directory. You may
+modify these libraries, replace them in this editor and reverse engineer
+the combined work to debug those modifications.
+
+Corresponding source downloads
+
+heic-to 1.6.7 (includes JS sources, worker, native JS inputs and build script):
+https://github.com/hoppergee/heic-to/archive/78345a3fcdb4a1d70d513fce2646aeff0127f7ba.tar.gz
+libheif 1.23.7:
+https://github.com/strukturag/libheif/archive/12a259a5882dd99d45ec5fc77e296a3b620d1e2e.tar.gz
+libde265 1.0.16:
+https://github.com/strukturag/libde265/archive/7ba65889d3d6d8a0d99b5360b028243ba843be3a.tar.gz
+The upstream release package, including the compiled CSP browser module:
+https://registry.npmjs.org/heic-to/-/heic-to-1.6.7.tgz
+
+Rebuilding and replacing the decoder
+
+The native build procedure is in the heic-to README, under Development guide.
+https://github.com/hoppergee/heic-to/blob/78345a3fcdb4a1d70d513fce2646aeff0127f7ba/README.md#development-guide
+For the CSP variant use:
+  LIBDE265_VERSION=1.0.16 USE_UNSAFE_EVAL=0 USE_WASM=0 ../build-emscripten.sh ..
+To rebuild after native changes, replace src/lib/libheif-without-unsafe-eval.js
+in the heic-to source tree with the resulting JavaScript library. Install
+the dependencies from the heic-to lockfile with yarn, then run yarn build.
+
+The editor adapts dist/csp/heic-to.min.js for classic-script loading. For
+1.6.7 it wraps the module in an anonymous immediately invoked function
+and replaces the two named ES exports with a window object. No change was
+made to the image decoder algorithms. For a locally rebuilt module,
+bundle the following entry point as an IIFE using esbuild from heic-to:
+  import { heicTo, isHeic } from "./dist/csp/heic-to.min.js";
+  window.PortfolioHeic = { decode: heicTo, recognizes: isHeic };
+The public API consists of decode(options) and recognizes(file). In index.html, replace only the contents of
+<script data-asset="editor-heic-vendor.js"> with the resulting classic
+script. Keep the closing </script> tag and retain the license notices.
+Save the file and reload the editor. This operation requires no signing
+key or account.

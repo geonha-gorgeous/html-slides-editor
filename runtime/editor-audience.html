@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>공유 발표</title>
+  <link rel="stylesheet" href="editor-live.css">
+  <script defer src="editor-runtime.js"></script>
+  <script defer src="editor-slide-viewport.js"></script>
+  <script defer src="editor-slide-templates.js"></script>
+  <script defer src="editor-theme.js"></script>
+  <script defer src="editor-youtube.js"></script>
+  <script defer src="editor-object-motion.js"></script>
+  <script defer src="editor-live.js"></script>
+  <script defer src="editor-live-widgets.js"></script>
+  <script defer src="editor-slide-motion.js"></script>
+  <script defer src="editor-slide-numbers.js"></script>
+  <script defer src="editor-presentation.js"></script>
+  <script defer src="editor-svg-complex.js"></script>
+  <script defer src="portfolio-io.js"></script>
+  <script defer src="portfolio-base.js"></script>
+  <script defer src="editor-audience.js"></script>
+</head>
+<body class="audience">
+  <header>
+    <h1>공유 발표</h1>
+    <button id="audience-prototype" type="button" disabled>프로토타입 열기</button>
+    <output id="audience-status" role="status">발표 시작을 기다리는 중입니다.</output>
+  </header>
+  <main>
+    <section id="audience-stage" aria-label="발표 장표">
+      <iframe sandbox="allow-same-origin" title="발표 장표" width="1440" height="900"></iframe>
+    </section>
+    <section id="audience-poll" class="live-poll" aria-label="발표 투표" hidden></section>
+  </main>
+  <dialog id="audience-prototype-dialog" aria-label="프로토타입">
+    <button id="audience-prototype-close" type="button" autofocus>닫기</button>
+    <div class="live-prototype"></div>
+  </dialog>
+</body>
+</html>
