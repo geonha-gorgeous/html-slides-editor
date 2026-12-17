@@ -394,14 +394,12 @@ button svg {
 .pixel-tools-dialog [role=status]{min-height:1.5em;color:#555;margin:8px 0}
 .pixel-tools-dialog footer{justify-content:flex-end;flex-wrap:wrap}
 </style>
-  <style data-asset="editor-media-placement.css">.work-tools .media-insert-tools #add-image{width:18px;min-width:18px;padding:0}
+  <style data-asset="editor-media-placement.css">.work-tools .media-insert-tools #add-image{width:24px;min-width:24px;padding:0}
 .work-tools .media-insert-tools #add-image svg{width:12px;height:12px}
 .media-placement-cursor{position:fixed;z-index:100;pointer-events:none;display:flex;align-items:flex-start;gap:3px}
 .media-placement-cursor[hidden]{display:none}
 .media-placement-cursor> :first-child{width:46px;height:36px;object-fit:contain;background:white;border:1px solid #858585;border-radius:3px;box-shadow:0 2px 5px #0003}
 .media-placement-cursor output{padding:1px 4px;border-radius:8px;background:#1665c1;color:white;font:500 11px/15px system-ui}
-@media(max-width:440px){.work-tools .media-insert-tools #add-image{width:15px;min-width:15px}}
-@media(pointer:coarse){.work-tools .media-insert-tools #add-image{width:24px;min-width:24px}}
 @media(max-width:359px){.work-tools:has(.media-insert-tools){height:auto;max-height:none;flex-wrap:wrap;justify-content:center;row-gap:2px}}
 </style>
   <style data-asset="editor-style-clipboard.css">.style-property-picker{font-size:12px;margin:6px 0 10px}
@@ -1320,7 +1318,7 @@ body[data-left-panel="layers"] #page-list { display:none; }
 .work-tools > button > svg,.work-tools > div > button > svg { width:20px; height:20px; stroke-width:1.5; }
 .work-tools button[aria-pressed=true],.work-tools button[data-draw][aria-pressed=true]:hover { background:#fff0e8; color:#ab3c07; }
 .shell-tool-pair { display:flex; align-items:center; }
-.work-tools .shell-tool-pair .shell-chevron { width:16px; min-width:16px; padding:0; }
+.work-tools .shell-tool-pair .shell-chevron { width:24px; min-width:24px; padding:0; }
 .work-tools .shell-chevron svg { width:12px;height:12px; }
 .shell-tool-pair:first-child #select-mode { border-radius:6px 0 0 6px; }
 .shell-tool-pair:first-child .shell-chevron { border-radius:0 6px 6px 0; }
@@ -1348,7 +1346,7 @@ body[data-left-panel="layers"] #page-list { display:none; }
 .panel-tabs select { margin-left:auto; min-width:0; max-width:77px; border:0; min-height:26px; padding:2px; font-size:11px; }
 .shell-slide-context { border-block:1px solid var(--line); padding:10px 12px; gap:7px; font-size:13px; font-weight:620; justify-content:space-between; }
 .shell-slide-context .page-tools { gap:1px; }
-.page-tools button { width:21px; min-height:23px; display:grid; place-content:center; padding:0; }
+.page-tools button { width:24px; min-height:24px; display:grid; place-content:center; padding:0; }
 .page-tools button svg { width:12px;height:12px; }
 .page-tools output { min-width:0; font-size:10px;font-weight:500;color:var(--muted);padding-inline:2px; }
 .panel-body { flex:1; min-height:0; overflow:auto; scrollbar-width:thin; scrollbar-color:#d9d9d9 transparent; }
@@ -1374,7 +1372,6 @@ body[data-editor-mode=slides] #design-layout-controls { display:none; }
   .workspace { grid-template-columns:158px minmax(0,1fr) 212px; gap:5px; padding:5px; }
   .work-tools { gap:0; padding:4px; }
   .work-tools > button,.work-tools > div > button { min-width:26px;padding:0 3px; }
-  .work-tools .shell-tool-pair .shell-chevron { min-width:13px; width:13px; }
 }
 @media (max-width:760px) {
   .shell-mobile-nav { display:flex; align-items:center; gap:6px; padding:3px 8px; height:40px; border-bottom:1px solid var(--line); background:white; }
@@ -1387,13 +1384,13 @@ body[data-editor-mode=slides] #design-layout-controls { display:none; }
   .work-tools { margin-bottom:8px; gap:0; padding:4px; }
   .work-tools > button,.work-tools > div > button { min-width:27px; height:34px; padding:0 3px; }
   .work-tools > button > svg,.work-tools > div > button > svg { width:18px;height:18px; }
-  .work-tools .shell-tool-pair .shell-chevron { min-width:13px; width:13px; }
   .shell-shapes .shell-drop-up { left:-75px; }
   #insert-menu { right:0;left:auto; }
   .slide-list-header { padding:8px 10px; }
 }
 #page-list button[aria-current=page] { background:#e5f3ff; color:#155ea0; }
 #page-list button .page-number { align-self:start; }
+#page-list button[aria-current=page] .page-number { color:inherit; }
 #theme-panel h2 { padding-bottom:12px; }
 #theme-panel .theme-style-picker { display:flex; align-items:center; gap:9px; padding:6px 8px; border:1px solid var(--line); border-radius:6px; }
 .theme-style-picker > span:last-child { flex:1; min-width:0; }
@@ -1506,7 +1503,15 @@ body[data-slide-view=grid] .shell-notes-dock {display:none}
   .shell-notes-dock > #shell-slide-notes {height:38px;padding:8px 11px}
   .shell-notes-dock > .shell-notes-handle {height:9px}
   .shell-mode-control {display:flex;align-items:center}
-  .work-tools .shell-mode-control > button {min-width:23px;width:23px;padding:0 2px}
+  .work-tools .shell-mode-control > button {min-width:24px;width:24px;padding:0 2px}
+}
+@media (min-width:360px) and (max-width:391px), (min-width:761px) and (max-width:791px) {
+  .work-tools > button,.work-tools > div > button {min-width:24px;width:24px;padding:0 2px}
+  .work-tools .shell-mode-control {padding-inline:1px}
+  .work-tools > .shell-mode-control > button {min-width:24px;width:24px;padding:0 2px}
+}
+@media (forced-colors:active) {
+  #mobile-document-title {color:CanvasText}
 }
 body[data-shell-theme=dark] {background:#1e1e1e}
 body[data-shell-theme=dark] :where(.page-sidebar,.editor-panel,.work-area,.shell-mobile-nav) {
@@ -2074,10 +2079,10 @@ body[data-shell-theme=dark] #canvas-zoom-options :is(input,button[type=submit]){
     <aside class="editor-panel" aria-label="레이어와 디렉션">
       <div class="shell-inspector-head">
         <div class="shell-top-actions">
-          <span class="shell-avatar" data-icon="person" title="현재 편집자" aria-label="현재 편집자"></span>
+          <span class="shell-avatar" role="img" data-icon="person" title="현재 편집자" aria-label="현재 편집자"></span>
           <button id="shell-save" type="button" data-target="save-file" data-icon="download" aria-label="HTML 저장" title="HTML 저장"></button>
           <button id="present" type="button" data-icon="play" aria-label="발표 보기" title="발표 보기" disabled></button>
-          <button id="open-sharing" type="button" title="공동 편집" aria-label="공동 편집">공유하기</button>
+          <button id="open-sharing" type="button" title="공동 편집">공유하기</button>
         </div>
         <div class="panel-tabs" role="group" aria-label="편집 패널">
           <button id="show-inspector" type="button" aria-controls="inspector-panel" aria-pressed="true">디자인</button>
@@ -6094,7 +6099,42 @@ SOFTWARE.
     element.style.clipPath = view.x || view.y ? 'inset('+view.y+'px '+view.x+'px)' : '';
     element.style.transform = 'translate(-50%, -50%) scale('+scale+')';
   }
-  window.PortfolioSlideViewport = {bounds,read,fitScreen};
+  // Both print paths crop the same fixed authoring surface to each slide's native dimensions.
+  function frameForPrint(deck, bounds) {
+    const doc = deck.ownerDocument;
+    const rules = new Set();
+    const frames = [];
+    for (const section of deck.querySelectorAll(':scope > section.slide')) {
+      const size = section.querySelector('[data-portfolio-pptx-size]')?.dataset.portfolioPptxSize;
+      const { x, y, width, height } = bounds(size);
+      if (!x && !y) continue;
+      const page = 'slide-' + width + '-' + height;
+      rules.add('@page ' + page + ' {size:' + width + 'px ' + height + 'px;margin:0}');
+      const frame = doc.createElement('div');
+      frame.className = 'print-source-frame';
+      Object.assign(frame.style, {width:width+'px', height:height+'px', page});
+      frame.style.setProperty('--print-left', -x+'px');
+      frame.style.setProperty('--print-top', -y+'px');
+      section.replaceWith(frame);
+      frame.append(section);
+      frames.push(frame);
+    }
+    if (!frames.length) return;
+    const style = doc.createElement('style');
+    style.textContent = [...rules].join('\n') + `
+.print-source-frame{position:relative;overflow:hidden;break-after:page;break-inside:avoid}
+.print-source-frame:last-child{break-after:auto}
+#deck>.print-source-frame>.slide{display:block!important;position:absolute!important;left:var(--print-left)!important;top:var(--print-top)!important;margin:0!important;transform:none!important;break-after:auto!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+@media screen{.print-source-frame{margin:16px auto}}
+@media print{html,body,.stage,#deck{width:auto!important}.stage{place-items:normal}}`;
+    doc.head.append(style);
+    return () => {
+      for (const frame of frames) frame.replaceWith(frame.firstElementChild);
+      style.remove();
+    };
+  }
+
+  window.PortfolioSlideViewport = {bounds,read,fitScreen,frameForPrint};
 })();
 </script>
 <script data-asset="editor-youtube.js">(() => {
@@ -8930,6 +8970,15 @@ ${slide} .portfolio-annotation[data-annotation-type="text"] { font-family: ${fam
     return style.format === 'parentheses' ? number + ' (' + count + ')' : number + ' / ' + count;
   }
 
+  // The persisted coordinates refer to the visible slide, including on imported portrait pages.
+  function position(badge, point, view) {
+    badge.style.left = view.x + view.width * point.x / 100 + 'px';
+    badge.style.top = view.y + view.height * point.y / 100 + 'px';
+    badge.style.right = badge.style.bottom = 'auto';
+    badge.style.whiteSpace = 'nowrap';
+    badge.style.transform = 'translate(' + (-point.x) + '%,' + (-point.y) + '%)';
+  }
+
   function controls(form, apply) {
     const toggle = form.elements.number;
     const group = document.createElement('div');
@@ -8964,7 +9013,7 @@ ${slide} .portfolio-annotation[data-annotation-type="text"] { font-family: ${fam
       if (!badge || event.button !== 0) return;
       event.preventDefault();
       event.stopPropagation();
-      const area = badge.parentElement.getBoundingClientRect();
+      const area = window.PortfolioSlideViewport.read(badge.parentElement);
       const bounds = badge.getBoundingClientRect();
       const original = normalize(badge.dataset.numberPosition ? JSON.parse(badge.dataset.numberPosition) : {});
       const startX = event.clientX, startY = event.clientY;
@@ -8973,9 +9022,7 @@ ${slide} .portfolio-annotation[data-annotation-type="text"] { font-family: ${fam
       function move(e) {
         posX = clamp(original.x + (e.clientX - startX) * 100 / Math.max(1, area.width - bounds.width));
         posY = clamp(original.y + (e.clientY - startY) * 100 / Math.max(1, area.height - bounds.height));
-        badge.style.left = posX + '%'; badge.style.top = posY + '%';
-        badge.style.right = badge.style.bottom = 'auto';
-        badge.style.transform = 'translate(' + (-posX) + '%,' + (-posY) + '%)';
+        position(badge, {x:posX, y:posY}, area);
       }
       function finish(e) {
         badge.removeEventListener('pointermove',move);
@@ -8998,7 +9045,7 @@ ${slide} .portfolio-annotation[data-annotation-type="text"] { font-family: ${fam
       x.value = value.x; y.value = value.y; sync();
     } };
   }
-  window.PortfolioSlideNumbers = { normalize, label, controls };
+  window.PortfolioSlideNumbers = { normalize, label, controls, position };
 })();
 </script>
 <script data-asset="editor-presenter-notes.js">(() => {
@@ -9171,7 +9218,8 @@ ${slide} .portfolio-annotation[data-annotation-type="text"] { font-family: ${fam
   }
 
   // The exported viewer also runs this function without editor dependencies.
-  function decorate(section, settings, index, animate = true, numberLabel) {
+  function decorate(section, settings, index, animate = true, numberLabel,
+      positionNumber = window.PortfolioSlideNumbers.position, bounds = window.PortfolioSlideViewport.bounds) {
     section.querySelector(':scope > .portfolio-slide-number')?.remove();
     if (animate && settings?.transition && settings.transition !== 'none') {
       section.dataset.slideMotion = settings.transition;
@@ -9184,13 +9232,10 @@ ${slide} .portfolio-annotation[data-annotation-type="text"] { font-family: ${fam
       const badge = section.ownerDocument.createElement('span');
       badge.className = 'portfolio-slide-number';
       badge.textContent = numberLabel ?? String(index + 1);
-      const style = settings.numberStyle;
-      if (style) {
-        badge.style.left = style.x + '%'; badge.style.top = style.y + '%';
-        badge.style.right = badge.style.bottom = 'auto';
-        badge.style.transform = 'translate(' + (-style.x) + '%,' + (-style.y) + '%)';
-        badge.dataset.numberPosition = JSON.stringify({x:style.x, y:style.y});
-      }
+      const style = settings.numberStyle || { x:98, y:98 };
+      const size = section.querySelector('[data-portfolio-pptx-size]')?.dataset.portfolioPptxSize;
+      positionNumber(badge, style, bounds(size));
+      badge.dataset.numberPosition = JSON.stringify({x:style.x, y:style.y});
       section.append(badge);
     }
   }
@@ -9244,6 +9289,11 @@ ${slide} .portfolio-annotation[data-annotation-type="text"] { font-family: ${fam
   }
 
   async function printDeck(snapshot, report) {
+    const printable = snapshot.slides.filter(slide => !slide.presentation?.skip);
+    if (!printable.length) {
+      report('인쇄할 장표가 없습니다. 건너뛰기를 해제하거나 다른 장표를 선택해 주세요.', 'error');
+      return;
+    }
     const popup = window.open('', '_blank');
     if (!popup) {
       report('인쇄 창을 열 수 없습니다. 브라우저에서 이 편집기의 팝업을 허용해 주세요.', 'error');
@@ -9278,30 +9328,13 @@ ${slide} .portfolio-annotation[data-annotation-type="text"] { font-family: ${fam
     const deck = target.createElement('div');
     deck.id = 'deck';
     deck.className = 'deck-frame';
-    const pageRules = new Set();
-    deck.append(...snapshot.slides.filter(slide => !slide.presentation?.skip).map((slide, index) => {
+    deck.append(...printable.map((slide, index) => {
       const section = slideSection(target, slide, index, false, snapshot.numberingSlides || snapshot.slides);
       section.classList.add('print-slide');
-      const base = window.PortfolioEditorPage;
-      const native = window.PortfolioPowerPointDrawing.exportCanvas([slide], base.width, base.height);
-      if (Math.abs(native.x) < .5 && Math.abs(native.y) < .5) return section;
-      const width = Math.round(native.wide * native.unit), height = Math.round(native.tall * native.unit);
-      const pageName = 'slide-' + width + '-' + height;
-      pageRules.add('@page ' + pageName + ' {size:' + width + 'px ' + height + 'px;margin:0}');
-      const area = target.createElement('div');
-      area.className = 'print-source-frame';
-      Object.assign(area.style, {width:width+'px',height:height+'px',page:pageName});
-      section.style.setProperty('left', -native.x + 'px', 'important');
-      section.style.setProperty('top', -native.y + 'px', 'important');
-      area.append(section);
-      return area;
+      return section;
     }));
-    if (pageRules.size) style.textContent += [...pageRules].join('\n') + `
-.print-source-frame{position:relative;overflow:hidden;break-after:page}
-.print-source-frame:last-child{break-after:auto}
-.print-source-frame>.slide.print-slide{position:absolute!important;margin:0!important;break-after:auto!important}
-@media screen{.print-source-frame{margin:16px auto}}
-@media print{#deck:has(>.print-source-frame){width:auto!important}.print-source-frame{break-inside:avoid}}`;
+    const viewport = window.PortfolioSlideViewport;
+    viewport.frameForPrint(deck, viewport.bounds);
     stage.append(deck);
     target.body.replaceChildren(header, stage);
     await Promise.all([target.fonts.ready, ...Array.from(deck.querySelectorAll('img'), image => image.decode().catch(() => {}))]);
@@ -9862,7 +9895,7 @@ ${slide} .portfolio-annotation[data-annotation-type="text"] { font-family: ${fam
     }
     const node=doc.createElement(tag);
     for (const a of source.attributes) {
-      if (['id','class','dir','lang','alt','title','width','height','colspan','rowspan','start','hidden','role','reversed','value'].includes(a.name) || /^data-[\w-]+$/.test(a.name)) node.setAttribute(a.name,a.value);
+      if (['id','class','dir','lang','alt','title','width','height','colspan','rowspan','start','hidden','aria-hidden','role','reversed','value'].includes(a.name) || /^data-[\w-]+$/.test(a.name)) node.setAttribute(a.name,a.value);
     }
     if (source.style.length) node.style.cssText=declarations(source.style);
     if (tag==='img') {
@@ -9906,41 +9939,79 @@ ${slide} .portfolio-annotation[data-annotation-type="text"] { font-family: ${fam
       window.PortfolioEditorGeometry.place(n,box);
       layer.append(n);return n;
     }
+    function invisible(css) {
+      return css.display==='none' || css.visibility==='hidden' || css.visibility==='collapse' || Number(css.opacity)===0;
+    }
+    // A span may be a flex/grid item, an entire card, or a wrapper around media.
+    // Only inline text runs can be merged safely into their parent's text box.
+    function textRun(node) {
+      if (node.nodeType===3) return true;
+      if (!inline.has(node.localName)) return false;
+      const css=style(node);
+      return invisible(css) || (['inline','contents'].includes(css.display) && Array.from(node.children).every(textRun));
+    }
+    function linkedText(anchor) {
+      const link=document.createElement('a');
+      const href=anchor.getAttribute('href');
+      if (safeLink(href)) {
+        link.setAttribute('href',destinations.get(href)||href);
+        if (!href.startsWith('#')) {
+          link.target='_blank';
+          link.rel='noopener noreferrer';
+        }
+      }
+      return link;
+    }
     function rich(node) {
       if(node.nodeType===3)return document.createTextNode(node.data);
-      const tag=node.localName;if(!inline.has(tag))return document.createTextNode(node.textContent);
-      const copy=document.createElement(tag), href=node.getAttribute('href');
-      if(tag==='a' && safeLink(href)){
-        copy.setAttribute('href',destinations.get(href)||href);
-        if(!href.startsWith('#')){copy.target='_blank';copy.rel='noopener noreferrer';}
+      if (invisible(style(node))) return document.createDocumentFragment();
+      const tag=node.localName;
+      if (!inline.has(tag)) {
+        const fragment=document.createDocumentFragment();
+        for (const child of node.childNodes) fragment.append(rich(child));
+        return fragment;
       }
+      const copy=tag==='a' ? linkedText(node) : document.createElement(tag);
       styles(copy,style(node),fontProps,scale);
       if(tag==='mark'||!transparent(style(node).backgroundColor))copy.style.backgroundColor=style(node).backgroundColor;
       for(const child of node.childNodes)copy.append(rich(child));
       return copy;
     }
     function textBox(node, nodes, rect, opacity, fullBlock) {
-      const body=nodes.map(n=>n.textContent).join('');if(!body.trim()||!rect.width||!rect.height)return;
-      const box=place('text',rect,node.title||body.trim().slice(0,50));box.style.padding='0';box.style.opacity=String(opacity);
+      if (!rect.width || !rect.height) return;
+      const content=document.createElement('div');
+      content.className='portfolio-text-content';
+      content.append(...nodes.map(rich));
+      const body=content.textContent.trim();
+      if (!body) return;
+      const anchor=node.closest('a[href]');
+      if (anchor) {
+        const link=linkedText(anchor);
+        styles(link,style(node),fontProps,scale);
+        link.append(...content.childNodes);
+        content.append(link);
+      }
+      const box=place('text',rect,node.title||body.slice(0,50));box.style.padding='0';box.style.opacity=String(opacity);
       styles(box,style(node),fontProps,scale);
-      const content=document.createElement('div');content.className='portfolio-text-content';
       if(fullBlock) {
         const pad=['top','right','bottom','left'].map(side=>(parseFloat(style(node).getPropertyValue('padding-'+side))+parseFloat(style(node).getPropertyValue('border-'+side+'-width')))*scale+'px');
         box.style.padding=pad.join(' ');
       }
-      content.append(...nodes.map(rich));box.append(content);
+      box.append(content);
     }
     function listMarker(node, rect, css, opacity) {
       const kind=css.listStyleType;
       if(kind==='none'||css.listStylePosition!=='outside')return;
       const bullet={disc:'•',circle:'◦',square:'▪'}[kind];
       const list=node.parentElement;
-      let ordinal=list.hasAttribute('start')?Number(list.getAttribute('start')):1;
+      const reversed=list.hasAttribute('reversed');
+      let ordinal=reversed ? list.querySelectorAll(':scope > li').length : 1;
+      if (list.hasAttribute('start')) ordinal=Number(list.getAttribute('start'));
       for(const item of list.children){
         if(item.localName!=='li')continue;
         if(item.hasAttribute('value'))ordinal=Number(item.getAttribute('value'));
         if(item===node)break;
-        ordinal+=list.hasAttribute('reversed')?-1:1;
+        ordinal+=reversed?-1:1;
       }
       const label=bullet||((kind==='lower-alpha'||kind==='upper-alpha')&&ordinal>=1&&ordinal<=26
         ?String.fromCharCode((kind==='upper-alpha'?64:96)+ordinal):String(ordinal))+'.';
@@ -9948,11 +10019,13 @@ ${slide} .portfolio-annotation[data-annotation-type="text"] { font-family: ${fam
       styles(marker,css,fontProps,scale);marker.style.padding='0';marker.style.opacity=String(opacity);marker.style.textAlign='right';
       const content=document.createElement('div');content.className='portfolio-text-content';content.textContent=label;marker.append(content);
     }
+    let heading;
     function draw(node, inheritedOpacity) {
-      const css=style(node);if(css.display==='none'||css.visibility==='hidden')return;
+      const css=style(node);if(invisible(css))return;
       const rect=node.getBoundingClientRect(), opacity=inheritedOpacity*(Number(css.opacity)||0);
       if(!opacity)return;
       const tag=node.localName;
+      if (!heading && ['h1','h2','h3'].includes(tag)) heading=rich(node).textContent.trim();
       if(tag==='svg'){
         const box=place('vector',rect,'SVG');
         const vector=document.importNode(node,true);
@@ -9962,6 +10035,8 @@ ${slide} .portfolio-annotation[data-annotation-type="text"] { font-family: ${fam
       }
       if(tag==='img'){
         const box=place('image',rect,node.alt||'이미지');box.style.opacity=String(opacity);
+        const destination=destinations.get(node.closest('a[href]')?.getAttribute('href'));
+        if (destination) box.dataset.portfolioJump=destination.slice(1);
         const img=document.createElement('img');img.src=node.getAttribute('src');img.alt=node.alt;
         img.style.cssText='display:block;width:100%;height:100%';img.style.objectFit=css.objectFit;
         img.style.objectPosition=css.objectPosition;styles(box,css,paintProps,scale);box.append(img);return;
@@ -9983,22 +10058,22 @@ ${slide} .portfolio-annotation[data-annotation-type="text"] { font-family: ${fam
         styles(box,css,paintProps,scale);
       }
       if(tag==='li')listMarker(node,rect,css,opacity);
-      const children=[...node.childNodes], allInline=children.every(c=>c.nodeType===3 || inline.has(c.localName));
-      if(allInline){textBox(node,children,rect,opacity,true);return;}
+      const children=[...node.childNodes], allInline=children.every(textRun);
+      if(allInline && css.display!=='contents'){textBox(node,children,rect,opacity,true);return;}
       let pending=[];
       function flush(){
         if(pending.length && pending.some(n=>n.textContent.trim())){const range=d.createRange();range.setStartBefore(pending[0]);range.setEndAfter(pending.at(-1));textBox(node,pending,range.getBoundingClientRect(),opacity,false);}
         pending=[];
       }
       for(const child of children){
-        if(child.nodeType===3||inline.has(child.localName))pending.push(child);
+        if(textRun(child))pending.push(child);
         else{flush();if(child.nodeType===1)draw(child,opacity);}
       }
       flush();
     }
     draw(root,1);
     const background=[root,d.body,d.documentElement].map(n=>hex(style(n).backgroundColor)).find(Boolean)||'#ffffff';
-    const title=(root.getAttribute('data-title') || root.querySelector('h1,h2,h3')?.textContent || (count===1&&fallbackTitle) || '슬라이드 '+number).trim().slice(0,160);
+    const title=(root.getAttribute('data-title') || heading || (count===1&&fallbackTitle) || '슬라이드 '+number).trim().slice(0,160);
     return {id:'slide-'+number,title,section:'HTML',className:'',case:'',source:'',html:layer.outerHTML,
       theme:window.PortfolioEditorTheme.normalize({...window.PortfolioEditorTheme.defaultStyle,background})};
   }
@@ -10026,8 +10101,12 @@ ${slide} .portfolio-annotation[data-annotation-type="text"] { font-family: ${fam
       const destinations=new Map(roots.map((root,i)=>[root.id?'#'+root.id:null,'#slide-'+(i+1)]));
       const slides=roots.map((root,i)=>{
         root.hidden=false;root.classList.add('active');
+        if (root.hasAttribute('aria-hidden')) root.setAttribute('aria-hidden','false');
         if(d.defaultView.getComputedStyle(root).display==='none')root.style.setProperty('display','block','important');
         const css=d.defaultView.getComputedStyle(root);
+        // Other deck viewers hide inactive slides with visibility or opacity.
+        if (css.visibility!=='visible') root.style.setProperty('visibility','visible','important');
+        if (Number(css.opacity)===0) root.style.setProperty('opacity','1','important');
         if(css.position==='fixed' && root.getBoundingClientRect().height<=0)root.style.position='relative';
         // Un-sized HTML sections have intrinsic text height. Give these the presentation viewport.
         const previous=root.style.height;root.style.height='fit-content';
@@ -10279,21 +10358,38 @@ ${slide} .portfolio-annotation[data-annotation-type="text"] { font-family: ${fam
     const boot = page.createElement('script');
     boot.textContent = `const documentModel = JSON.parse(document.getElementById('${documentId}').textContent);
 const escapeTitle = value => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
-window.PORTFOLIO_SLIDES = documentModel.slides.map(s => ({ ...s, class:s.className, body:s.html, title:escapeTitle(s.title) }));
+const presented = documentModel.slides.filter(slide => !slide.presentation?.skip);
+if (!presented.length) {
+  document.getElementById('deck').textContent = '모든 장표가 발표에서 제외되어 있습니다. 편집기에서 이 파일을 열어 건너뛰기를 해제해 주세요.';
+  document.querySelectorAll('.controls, .deck-bottom').forEach(node => node.remove());
+} else {
+window.PORTFOLIO_SLIDES = presented.map(s => ({ ...s, class:s.className, body:s.html, title:escapeTitle(s.title) }));
 ${viewer}
 ;(${window.PortfolioSlideMotion.installViewer.toString()})(document.getElementById('deck'),documentModel.slides,${window.PortfolioSlideMotion.play.toString()});
 const slideNumberLabel = ${window.PortfolioSlideNumbers.label.toString()};
-for (const [index, slide] of documentModel.slides.entries()) {
+const positionNumber = ${window.PortfolioSlideNumbers.position.toString()};
+const nativeBounds = ${window.PortfolioSlideViewport.bounds.toString()};
+const frameForPrint = ${window.PortfolioSlideViewport.frameForPrint.toString()};
+let restoreFrames;
+addEventListener('beforeprint', () => {
+  restoreFrames ??= frameForPrint(document.getElementById('deck'), nativeBounds);
+});
+addEventListener('afterprint', () => {
+  restoreFrames?.();
+  restoreFrames = undefined;
+});
+for (const [index, slide] of presented.entries()) {
   const section = document.getElementById(slide.id);
   if (slide.layoutId) section.setAttribute('data-layout-id', slide.layoutId);
-  ;(${window.PortfolioEditorPresentation.decorate.toString()})(section, slide.presentation, index, true, slideNumberLabel(documentModel.slides, slide.id, slide.presentation?.numberStyle));
+  ;(${window.PortfolioEditorPresentation.decorate.toString()})(section, slide.presentation, index, true, slideNumberLabel(documentModel.slides, slide.id, slide.presentation?.numberStyle), positionNumber, nativeBounds);
 }
 ;(${window.PortfolioEditorPresentation.installJumps.toString()})(document.getElementById('deck'),
-  new Map(documentModel.slides.map((slide, index) => [slide.id, { index, title: slide.title }])), window.portfolio.go);
-;(${followPositionedPage.toString()})(${window.PortfolioSlideViewport.bounds.toString()});
+  new Map(presented.map((slide, index) => [slide.id, { index, title: slide.title }])), window.portfolio.go);
+;(${followPositionedPage.toString()})(nativeBounds);
 ;(${pauseHiddenVideos.toString()})();
 ;(${window.PortfolioObjectMotion.installViewer.toString()})((${window.PortfolioObjectMotion.runtime.toString()})(),document.getElementById('deck'));
-;(${window.PortfolioYouTube.viewer.toString()})(document.getElementById('deck'),${window.PortfolioYouTube.mount.toString()});`;
+;(${window.PortfolioYouTube.viewer.toString()})(document.getElementById('deck'),${window.PortfolioYouTube.mount.toString()});
+}`;
     page.body.append(boot);
     return '<!doctype html>\n' + page.documentElement.outerHTML;
   }
@@ -12391,8 +12487,14 @@ for (const [index, slide] of documentModel.slides.entries()) {
       if (root.contains(event.target) || event.target.closest('button[data-drawer="properties"], #show-inspector')) {
         const beforeFocusMoves = current();
         if (beforeFocusMoves) selection = beforeFocusMoves;
-      } else if (event.target !== doc.defaultView.frameElement) update(null);
+      } else if (event.target !== doc.defaultView.frameElement && !root.parentElement.contains(event.target)) {
+        update(null);
+      }
     }, true);
+    // Hiding the toolbar on pointerdown would move the inspector control before pointerup.
+    root.parentElement.addEventListener('click', event => {
+      if (selection && !root.contains(event.target)) update(null);
+    });
     doc.addEventListener('keydown', event => {
       if (!(event.metaKey || event.ctrlKey) || event.altKey || event.shiftKey
         || event.isComposing || event.keyCode === 229) return;
@@ -14755,7 +14857,10 @@ for (const [index, slide] of documentModel.slides.entries()) {
         for (const node of targets) {
           const parent = node.parentElement;
           node.remove();
-          if (!parent.childElementCount && parent.classList.contains('portfolio-annotation-layer')) parent.remove();
+          // A blank slide still needs its original canvas dimensions.
+          if (!parent.childElementCount && parent.matches('.portfolio-annotation-layer:not([data-portfolio-pptx-size])')) {
+            parent.remove();
+          }
         }
       });
       section.focus({ preventScroll: true });
@@ -17397,7 +17502,7 @@ var d=(t,e,r)=>new Promise((c,m)=>{var o=s=>{try{a(r.next(s))}catch(u){m(u)}},n=
     const active = () => activeGroup;
     const callbacks = { picked, active, nodes, select, editable, edit };
     const { members, pick, group, canGroup, groupChoices, selectGroup } = groups.createGroupCommands(callbacks);
-    const { removable, duplicate, remove } = structure.createLayerCommands({ ...callbacks, page, prepare });
+    const { removable, duplicate: duplicateLayers, remove } = structure.createLayerCommands({ ...callbacks, page, prepare });
     const layout = layoutTools.arrange(callbacks);
     const clipboard = structure.createClipboard({ ...callbacks, page, prepare, update, remove, removable });
     const distributionUnits = () => structure.distributionUnits(transformTargets(), nodes());
@@ -17446,11 +17551,18 @@ var d=(t,e,r)=>new Promise((c,m)=>{var o=s=>{try{a(r.next(s))}catch(u){m(u)}},n=
       showBounds();
       update();
     }
+    function duplicate() {
+      // The clone must not inherit an active editor without its event handlers.
+      text.close();
+      duplicateLayers();
+    }
+
     /** Wrap a deliberate layer change in a single undo step. */
     function edit(operation, maintainLayout = true) {
       flush();
       const prior = maintainLayout && layout.record(selected);
       operation();
+      if (selected.length === 1 && !editable(selected[0])) text.close();
       if (prior) layout.reflow(prior);
       showBounds();
       change();
@@ -25561,6 +25673,12 @@ SOFTWARE.
     const size=String(current?.html || '').match(/\bdata-portfolio-pptx-size="(\d{1,8},\d{1,8})"/)?.[1];
     if(!size)return html;
     const template=document.createElement('template');template.innerHTML=html;
+    // Position newly authored content inside the visible slide. Imported layers already use canvas coordinates.
+    const content=template.content.firstElementChild;
+    if(content?.matches('h2[data-portfolio-empty-text],.portfolio-template')){
+      const {x,y,width}=window.PortfolioSlideViewport.bounds(size);
+      if(x || y) Object.assign(content.style,{position:'absolute',left:x+'px',top:y+'px',width:width+'px'});
+    }
     let layer=template.content.querySelector('.portfolio-annotation-layer');
     if(!layer){layer=document.createElement('div');layer.className='portfolio-annotation-layer';template.content.append(layer);}
     layer.dataset.portfolioPptxSize=size;
@@ -27049,7 +27167,17 @@ SOFTWARE.
     const items = layer ? Array.from(layer.children).map(node => ({ id: node.dataset.annotationId, html: node.outerHTML })) : [];
     if (items.some(item => !item.id) || new Set(items.map(item => item.id)).size !== items.length) return null;
     layer?.remove();
-    return { base: template.innerHTML, items };
+    return { base: template.innerHTML, wrapper: layer?.cloneNode(false).outerHTML, items };
+  }
+
+  // The layer itself stores the imported canvas size even when it has no objects.
+  function renderLayer(wrapper, items) {
+    if (!wrapper && !items.length) return '';
+    const template = document.createElement('template');
+    template.innerHTML = wrapper || '<div class="portfolio-annotation-layer"></div>';
+    const layer = template.content.firstElementChild;
+    layer.innerHTML = items.map(item => item.html).join('');
+    return layer.outerHTML;
   }
 
   function mergeDeck(base, local, remote, preferred) {
@@ -27091,7 +27219,8 @@ SOFTWARE.
       if (!a || !b || !c) return value(before, mine, theirs);
       const content = value(a.base, b.base, c.base);
       const items = list(a.items, b.items, c.items, value);
-      return content + (items.length ? '<div class="portfolio-annotation-layer">' + items.map(item => item.html).join('') + '</div>' : '');
+      const wrapper = value(a.wrapper, b.wrapper, c.wrapper);
+      return content + renderLayer(wrapper, items);
     }
 
     function slide(before, mine, theirs) {
@@ -29412,6 +29541,7 @@ SOFTWARE.
   updateNotesLimit();
   const savedNotes = Number(readPreference(notesKey));
   if (Number.isFinite(savedNotes) && savedNotes >= 34) notes.style.height = savedNotes + 'px';
+  notesHandle.setAttribute('aria-valuenow',String(notes.offsetHeight || 34));
   const resizeNotes = height => {
     const value = Math.max(34,Math.min(maxNotes(),height));
     notes.style.height = value + 'px'; savePreference(notesKey,String(value));
